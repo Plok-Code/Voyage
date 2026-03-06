@@ -1,0 +1,20 @@
+{
+  "extends": [
+    "next/core-web-vitals"
+  ],
+  "rules": {
+    "no-restricted-imports": [
+      "error",
+      {
+        "patterns": [
+          {
+            "group": [
+              "@/modules/*/internal/*"
+            ],
+            "message": "Imports inter-modules internes interdits. Passer par l'API publique du module."
+          }
+        ]
+      }
+    ]
+  }
+}

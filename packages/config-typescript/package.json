@@ -1,0 +1,10 @@
+{
+  "name": "@pays/config-typescript",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "base.json",
+    "nextjs.json"
+  ]
+}

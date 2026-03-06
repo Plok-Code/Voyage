@@ -1,0 +1,42 @@
+{
+  "name": "@pays/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:clean": "node -e \"require('node:fs').rmSync('.next',{recursive:true,force:true})\" && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier --check ."
+  },
+  "dependencies": {
+    "@pays/api-client": "workspace:*",
+    "@pays/api-contracts": "workspace:*",
+    "@pays/domain": "workspace:*",
+    "@pays/ui": "workspace:*",
+    "he": "^1.2.0",
+    "jpeg-js": "^0.4.4",
+    "leaflet": "^1.9.4",
+    "next": "14.2.0",
+    "pngjs": "^7.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@pays/config-eslint": "workspace:^",
+    "@types/geojson": "^7946.0.16",
+    "@types/he": "^1.2.3",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^20.16.5",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "eslint-config-next": "14.2.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.1"
+  }
+}

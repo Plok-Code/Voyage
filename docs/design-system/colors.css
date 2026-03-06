@@ -1,0 +1,139 @@
+/**
+ * Pays Platform - Design System
+ * Palette de couleurs complète
+ */
+
+:root {
+  /* ========================================
+     COULEURS PRIMAIRES - Ciel voyageur
+     ======================================== */
+  --sky-dawn: #7B8CDE;
+  --sky-dawn-rgb: 123, 140, 222;
+  
+  --sky-mid: #5B6BB8;
+  --sky-mid-rgb: 91, 107, 184;
+  
+  --sky-deep: #3A4780;
+  --sky-deep-rgb: 58, 71, 128;
+  
+  --sky-night: #1E2642;
+  --sky-night-rgb: 30, 38, 66;
+
+  /* ========================================
+     COULEURS SECONDAIRES - Montgolfière
+     ======================================== */
+  --balloon-lavender: #B8A9C9;
+  --balloon-lavender-rgb: 184, 169, 201;
+  
+  --balloon-blush: #E8B4B8;
+  --balloon-blush-rgb: 232, 180, 184;
+  
+  --balloon-cream: #F5E6D3;
+  --balloon-cream-rgb: 245, 230, 211;
+  
+  --balloon-sage: #A8C5B5;
+  --balloon-sage-rgb: 168, 197, 181;
+  
+  --balloon-gold: #D4A574;
+  --balloon-gold-rgb: 212, 165, 116;
+
+  /* ========================================
+     COULEURS NEUTRES - Nuages
+     ======================================== */
+  --cloud-white: #FAFBFF;
+  --cloud-white-rgb: 250, 251, 255;
+  
+  --cloud-soft: #F0F4F8;
+  --cloud-soft-rgb: 240, 244, 248;
+  
+  --cloud-mist: #E2E8F0;
+  --cloud-mist-rgb: 226, 232, 240;
+  
+  --cloud-border: #D8E0ED;
+  --cloud-border-rgb: 216, 224, 237;
+
+  /* ========================================
+     COULEURS DE TEXTE - Encre
+     ======================================== */
+  --ink-primary: #1A1F36;
+  --ink-primary-rgb: 26, 31, 54;
+  
+  --ink-secondary: #4A5568;
+  --ink-secondary-rgb: 74, 85, 104;
+  
+  --ink-muted: #718096;
+  --ink-muted-rgb: 113, 128, 150;
+  
+  --ink-placeholder: #A0AEC0;
+  --ink-placeholder-rgb: 160, 174, 192;
+
+  /* ========================================
+     COULEURS DE RISQUE - Vigilance
+     ======================================== */
+  --risk-normal: #7CB342;
+  --risk-normal-rgb: 124, 179, 66;
+  --risk-normal-light: #E8F5E9;
+  --risk-normal-dark: #33691E;
+  
+  --risk-vigilance: #E6A845;
+  --risk-vigilance-rgb: 230, 168, 69;
+  --risk-vigilance-light: #FFF3E0;
+  --risk-vigilance-dark: #E65100;
+  
+  --risk-deconseille: #E86A56;
+  --risk-deconseille-rgb: 232, 106, 86;
+  --risk-deconseille-light: #FFEBEE;
+  --risk-deconseille-dark: #C62828;
+  
+  --risk-formellement: #C62828;
+  --risk-formellement-rgb: 198, 40, 40;
+  --risk-formellement-light: #FFEBEE;
+  --risk-formellement-dark: #B71C1C;
+
+  /* ========================================
+     DÉGRADÉS
+     ======================================== */
+  /* Dégradé Hero - Ciel voyageur au crépuscule */
+  --gradient-hero: linear-gradient(
+    135deg, 
+    var(--sky-dawn) 0%, 
+    var(--balloon-lavender) 50%, 
+    var(--balloon-blush) 100%
+  );
+  
+  /* Dégradé Journée - Ciel clair */
+  --gradient-day: linear-gradient(
+    180deg, 
+    #EEF2FF 0%, 
+    var(--balloon-cream) 100%
+  );
+  
+  /* Dégradé Nuit - Pour mode sombre ou sections spéciales */
+  --gradient-night: linear-gradient(
+    180deg, 
+    var(--sky-night) 0%, 
+    var(--sky-deep) 100%
+  );
+  
+  /* Dégradé Carte - Surface élégante */
+  --gradient-card: linear-gradient(
+    145deg, 
+    #FFFFFF 0%, 
+    var(--cloud-white) 100%
+  );
+  
+  /* Dégradé Accent - Lueur chaude */
+  --gradient-glow: linear-gradient(
+    90deg, 
+    var(--balloon-blush) 0%, 
+    var(--balloon-cream) 50%, 
+    var(--balloon-sage) 100%
+  );
+  
+  /* Dégradé Subtil - Pour hover states */
+  --gradient-subtle: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(var(--sky-mid-rgb), 0.05) 100%
+  );
+}

@@ -1,0 +1,24 @@
+{
+  "extends": [
+    "../config-eslint/index.js"
+  ],
+  "rules": {
+    "no-restricted-imports": [
+      "error",
+      {
+        "patterns": [
+          {
+            "group": [
+              "react",
+              "react-dom",
+              "next/*",
+              "@pays/ui",
+              "@pays/web"
+            ],
+            "message": "Le domaine doit rester pur vis-a-vis de l'UI et du Framework."
+          }
+        ]
+      }
+    ]
+  }
+}

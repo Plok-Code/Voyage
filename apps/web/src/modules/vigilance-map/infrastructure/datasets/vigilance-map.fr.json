@@ -1,0 +1,30 @@
+[
+  {
+    "iso2": "FR",
+    "name_fr": "France",
+    "risk_level": "normal",
+    "last_updated": "2026-02-19",
+    "advice_url": "/fr/conseils-aux-voyageurs/conseils-par-pays-destination/france/"
+  },
+  {
+    "iso2": "ES",
+    "name_fr": "Espagne",
+    "risk_level": "vigilance_renforcee",
+    "last_updated": "2026-02-17",
+    "advice_url": "/fr/conseils-aux-voyageurs/conseils-par-pays-destination/espagne/"
+  },
+  {
+    "iso2": "ML",
+    "name_fr": "Mali",
+    "risk_level": "formellement_deconseille",
+    "last_updated": "2026-02-18",
+    "advice_url": "/fr/conseils-aux-voyageurs/conseils-par-pays-destination/mali/"
+  },
+  {
+    "iso2": "LB",
+    "name_fr": "Liban",
+    "risk_level": "deconseille_sauf_raison",
+    "last_updated": "2026-02-16",
+    "advice_url": "/fr/conseils-aux-voyageurs/conseils-par-pays-destination/liban/"
+  }
+]

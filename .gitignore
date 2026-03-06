@@ -1,0 +1,19 @@
+node_modules/
+.pnpm-store/
+
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+
+.DS_Store
+Thumbs.db
+
+.env
+.env.local
+.env.*.local
+
+# Local scratch/debug artifacts
+tmp_*
+*.log
+.turbo/

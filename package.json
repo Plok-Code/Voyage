@@ -1,0 +1,25 @@
+{
+  "name": "pays-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "corepack pnpm --filter @pays/web dev",
+    "build": "corepack pnpm -r --if-present build",
+    "lint": "corepack pnpm -r --if-present lint",
+    "test": "corepack pnpm -r --if-present test",
+    "typecheck": "corepack pnpm -r --if-present typecheck",
+    "format": "corepack pnpm -r --if-present format",
+    "dev:turbo": "turbo run dev --parallel",
+    "check:turbo": "turbo run lint typecheck test"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3",
+    "turbo": "^2.3.3"
+  }
+}

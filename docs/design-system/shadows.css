@@ -1,0 +1,257 @@
+/**
+ * Pays Platform - Design System
+ * Ombres et Effets
+ */
+
+:root {
+  /* ========================================
+     OMBRES
+     ======================================== */
+  
+  /* Petite ombre - Pour éléments subtils */
+  --shadow-xs: 0 1px 3px rgba(26, 31, 54, 0.04);
+  
+  /* Ombre standard - Cartes, boutons */
+  --shadow-sm: 0 2px 8px rgba(26, 31, 54, 0.06);
+  
+  /* Ombre moyenne - Hover states */
+  --shadow-md: 0 4px 14px rgba(26, 31, 54, 0.08);
+  
+  /* Ombre large - Dropdowns, modals */
+  --shadow-lg: 0 8px 24px rgba(26, 31, 54, 0.12);
+  
+  /* Ombre extra - Modals, overlays */
+  --shadow-xl: 0 12px 32px rgba(26, 31, 54, 0.14);
+  
+  /* Ombre colorée - Focus states, accents */
+  --shadow-colored: 0 4px 14px rgba(91, 107, 184, 0.25);
+  --shadow-colored-lg: 0 8px 24px rgba(91, 107, 184, 0.3);
+  
+  /* Ombre intérieure - Input focus */
+  --shadow-inner: inset 0 2px 4px rgba(26, 31, 54, 0.04);
+
+  /* ========================================
+     TRANSITIONS
+     ======================================== */
+  
+  /* Timing functions */
+  --ease-linear: linear;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  
+  /* Durations */
+  --duration-instant: 75ms;
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 350ms;
+  --duration-slower: 500ms;
+
+  /* ========================================
+     ANIMATIONS
+     ======================================== */
+  
+  /* Transitions prédéfinies */
+  --transition-colors: color var(--duration-fast) var(--ease-in-out),
+                       background-color var(--duration-fast) var(--ease-in-out),
+                       border-color var(--duration-fast) var(--ease-in-out);
+  
+  --transition-transform: transform var(--duration-normal) var(--ease-smooth);
+  
+  --transition-shadow: box-shadow var(--duration-fast) var(--ease-in-out);
+  
+  --transition-all: all var(--duration-normal) var(--ease-smooth);
+  
+  --transition-opacity: opacity var(--duration-fast) var(--ease-in-out);
+}
+
+/* ========================================
+   CLASSES D'OMBRES
+   ======================================== */
+
+.shadow-xs { box-shadow: var(--shadow-xs); }
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+.shadow-inner { box-shadow: var(--shadow-inner); }
+.shadow-none { box-shadow: none; }
+
+/* ========================================
+   ANIMATIONS KEYFRAMES
+   ======================================== */
+
+/* Float - Pour les éléments décoratifs (montgolfières) */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+@keyframes float-delayed {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-1deg);
+  }
+}
+
+/* Pulse - Pour les alertes critiques */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* Fade In Up - Pour les apparitions de contenu */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Slide In - Pour les modals, drawers */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Shimmer - Pour les loading states */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Spin - Pour les loaders */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Bounce - Pour les notifications */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* ========================================
+   CLASSES D'ANIMATION
+   ======================================== */
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 5s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp var(--duration-slow) var(--ease-out) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--duration-normal) var(--ease-out) forwards;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.animate-bounce {
+  animation: bounce 1s var(--ease-bounce) infinite;
+}
+
+/* Shimmer loading */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--cloud-soft) 25%,
+    var(--cloud-mist) 50%,
+    var(--cloud-soft) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ========================================
+   REDUCED MOTION
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .animate-float,
+  .animate-float-delayed,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+}

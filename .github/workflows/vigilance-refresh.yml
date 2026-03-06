@@ -1,0 +1,45 @@
+name: Vigilance Refresh
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Force a full refresh crawl (1 or 0)"
+        required: false
+        default: "0"
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ensure refresh secrets are configured
+        run: |
+          if [ -z "${{ secrets.VIGILANCE_REFRESH_URL }}" ]; then
+            echo "Missing VIGILANCE_REFRESH_URL secret"
+            exit 1
+          fi
+
+          if [ -z "${{ secrets.VIGILANCE_REFRESH_TOKEN }}" ]; then
+            echo "Missing VIGILANCE_REFRESH_TOKEN secret"
+            exit 1
+          fi
+
+      - name: Trigger vigilance refresh
+        env:
+          REFRESH_URL: ${{ secrets.VIGILANCE_REFRESH_URL }}
+          REFRESH_TOKEN: ${{ secrets.VIGILANCE_REFRESH_TOKEN }}
+          FULL_REFRESH: ${{ github.event.inputs.full_refresh || '0' }}
+        run: |
+          if [ "${FULL_REFRESH}" = "1" ]; then
+            TARGET_URL="${REFRESH_URL}?full=1"
+          else
+            TARGET_URL="${REFRESH_URL}"
+          fi
+
+          curl --fail --show-error --silent \
+            -X POST "${TARGET_URL}" \
+            -H "Authorization: Bearer ${REFRESH_TOKEN}" \
+            -H "Accept: application/json" \
+            --max-time 60
